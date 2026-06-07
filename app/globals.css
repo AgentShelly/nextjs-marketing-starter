@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+@source "../app/**/*.{ts,tsx,mdx}";
+@source "../components/**/*.{ts,tsx}";
+@source "../content/**/*.{ts,tsx,mdx}";
+@source "../lib/**/*.{ts,tsx}";
+
+/* ============================================================
+   Caribbean Playa — CSS Custom Properties
+   ============================================================ */
+:root {
+  --color-limestone-50: #FDFAF5;
+  --color-limestone-100: #F5F0E8;
+  --color-limestone-200: #EBE4D6;
+  --color-limestone-900: #2A2620;
+
+  --color-emerald-50: #E6F3F3;
+  --color-emerald-500: #0A6E6E;
+  --color-emerald-700: #085858;
+
+  --color-gold-400: #E8C05A;
+  --color-gold-500: #E2B24A;
+  --color-gold-600: #C99A3A;
+
+  --color-terra-500: #C4704A;
+  --color-terra-600: #A85C38;
+
+  --color-ink-900: #1C1A16;
+  --color-ink-600: #5A5248;
+  --color-ink-300: #B0A89C;
+
+  --color-line: #E8E2D8;
+
+  /* Semantic aliases */
+  --color-bg: var(--color-limestone-50);
+  --color-text: var(--color-ink-900);
+  --color-primary: var(--color-emerald-500);
+  --color-accent: var(--color-gold-500);
+}
+
+/* ============================================================
+   @theme directive — Tailwind v4 CSS variable bridge
+   ============================================================ */
+@theme {
+  --color-limestone-50: #FDFAF5;
+  --color-limestone-100: #F5F0E8;
+  --color-limestone-200: #EBE4D6;
+  --color-limestone-900: #2A2620;
+
+  --color-emerald-50: #E6F3F3;
+  --color-emerald-500: #0A6E6E;
+  --color-emerald-700: #085858;
+
+  --color-gold-400: #E8C05A;
+  --color-gold-500: #E2B24A;
+  --color-gold-600: #C99A3A;
+
+  --color-terra-500: #C4704A;
+  --color-terra-600: #A85C38;
+
+  --color-ink-900: #1C1A16;
+  --color-ink-600: #5A5248;
+  --color-ink-300: #B0A89C;
+
+  --color-line: #E8E2D8;
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+/* ============================================================
+   Base Styles
+   ============================================================ */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--color-limestone-50);
+  color: var(--color-ink-900);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -9999px;
+  left: 0;
+  z-index: 9999;
+  padding: 0.75rem 1.5rem;
+  background: var(--color-emerald-500);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Focus rings */
+:focus-visible {
+  outline: 2px solid var(--color-emerald-500);
+  outline-offset: 2px;
+}
+
+/* Typography */
+h1,
+h2 {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+/* ============================================================
+   Blog prose spacing — overrides Tailwind Typography defaults
+   ============================================================ */
+.blog-prose p {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.blog-prose img {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.blog-prose hr {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  border-color: var(--color-line);
+}
+
+.blog-prose h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.blog-prose h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-limestone-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-600);
+}

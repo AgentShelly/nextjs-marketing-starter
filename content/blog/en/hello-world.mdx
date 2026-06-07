@@ -1,0 +1,31 @@
+# Hello World
+
+Welcome to your new Next.js 15 marketing starter. This is an example blog post — replace it with your own content.
+
+## Getting Started
+
+This starter includes everything you need to build a production-ready marketing site:
+
+- **Blog** — MDX-powered with syntax highlighting and custom components
+- **Contact form** — with rate limiting and Cloudflare Turnstile protection
+- **Stripe checkout** — a generic payment flow ready to customize
+- **i18n** — multi-locale routing with English and Spanish out of the box
+- **Design system** — color tokens, typography, and component library
+
+## Writing Blog Posts
+
+To add a new blog post:
+
+1. Add an entry to `lib/blog-posts.ts`
+2. Create the MDX file at `content/blog/en/your-slug.mdx`
+3. Add the slug to the `MDX_MODULES` map in `app/(marketing)/blog/[slug]/page.tsx`
+
+That's it. The blog index and sitemap update automatically.
+
+## Customization
+
+Replace `NEXT_PUBLIC_SITE_NAME` and `NEXT_PUBLIC_SITE_URL` in your `.env.local` to rebrand the site instantly.
+
+---
+
+*Happy building!*

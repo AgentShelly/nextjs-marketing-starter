@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact",
+    "inquire": "Inquire"
+  },
+  "footer": {
+    "tagline": "A Next.js 15 marketing site starter template.",
+    "info": "Information",
+    "copyright": "My Site. All rights reserved."
+  },
+  "inquiry": {
+    "title": "Send an Inquiry",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "send": "Send Inquiry",
+    "sending": "Sending...",
+    "success_title": "Message sent!",
+    "success_body": "We'll get back to you within 24 hours.",
+    "close": "Close"
+  },
+  "errors": {
+    "not_found_title": "Page not found",
+    "not_found_body": "The page you're looking for doesn't exist or has been moved.",
+    "back_home": "Back to Home"
+  }
+}

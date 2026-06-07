@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "inquire": "Consultar"
+  },
+  "footer": {
+    "tagline": "Una plantilla de inicio de marketing con Next.js 15.",
+    "info": "Información",
+    "copyright": "My Site. Todos los derechos reservados."
+  },
+  "inquiry": {
+    "title": "Enviar una consulta",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "message": "Mensaje",
+    "send": "Enviar consulta",
+    "sending": "Enviando...",
+    "success_title": "¡Mensaje enviado!",
+    "success_body": "Te responderemos en 24 horas.",
+    "close": "Cerrar"
+  },
+  "errors": {
+    "not_found_title": "Página no encontrada",
+    "not_found_body": "La página que buscas no existe o ha sido movida.",
+    "back_home": "Volver al inicio"
+  }
+}
